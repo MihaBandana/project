@@ -1,0 +1,698 @@
+/* Общие стили */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Навигационная панель */
+.navbar {
+    background: #333;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    padding: 10px;
+}
+
+.navbar a:hover {
+    background: #555;
+    border-radius: 5px;
+}
+
+/* Секции */
+.section {
+    padding: 50px 20px;
+    min-height: 100vh;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Подразделы */
+.subsections {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.subsection-btn {
+    background: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.subsection-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.content-img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+    margin: 20px 0;
+}
+
+.avatar {
+    width: 200px;
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
+}
+/* Главный экран */
+.main-screen {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: left; /* Изменили выравнивание текста */
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('фоновая_картинка.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    padding: 20px;
+}
+
+.main-content {
+    max-width: 1000px;
+    padding: 40px;
+    background: rgba(0, 0, 0, 0.7); /* Полупрозрачный фон для текста */
+    border-radius: 15px;
+    backdrop-filter: blur(5px); /* Эффект размытия фона */
+    margin: 20px;
+}
+
+.main-content h1 {
+    font-size: 2.5em;
+    margin-bottom: 25px;
+    color: #4CAF50; /* Акцентный цвет */
+}
+
+.main-content p {
+    font-size: 1.1em;
+    line-height: 1.8; /* Увеличили межстрочный интервал */
+    margin-bottom: 30px;
+    color: #e0e0e0; /* Светло-серый для лучшей читаемости */
+}
+
+.main-content h3 {
+    font-size: 1.8em;
+    margin: 30px 0 20px;
+    color: #4CAF50;
+}
+
+.main-content ul {
+    list-style-type: none;
+    padding-left: 20px;
+}
+
+.main-content ul li {
+    margin-bottom: 15px;
+    padding-left: 25px;
+    position: relative;
+    line-height: 1.6;
+    color: #e0e0e0;
+}
+
+.main-content ul li:before {
+    content: "•";
+    color: #4CAF50;
+    position: absolute;
+    left: 0;
+    font-size: 1.2em;
+}
+
+.main-image {
+    display: none; /* Скрыли изображение, так как фон уже есть */
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        padding: 20px;
+        margin: 10px;
+    }
+    
+    .main-content h1 {
+        font-size: 2em;
+    }
+    
+    .main-content p {
+        font-size: 1em;
+    }
+}
+#os {
+    padding: 40px 20px;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('фоновая_картинка.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#os .section-content4 {
+    max-width: 1000px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    margin: 20px;
+}
+
+#os h2 {
+    font-size: 2.0em;
+    color: #4CAF50;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.os-block {
+    margin: 30px 0;
+    padding: 20px;
+    border-left: 3px solid #4CAF50;
+    background: rgba(76, 175, 80, 0.05);
+}
+
+.os-title {
+    font-size: 1.5em;
+    color: #4CAF50;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.os-icon {
+    font-size: 1.2em;
+}
+
+.os-list {
+    list-style: none;
+    padding-left: 25px;
+}
+
+.os-list li {
+    margin: 10px 0;
+    position: relative;
+}
+
+.os-list li:before {
+    content: "•";
+    color: #4CAF50;
+    position: absolute;
+    left: -20px;
+    font-size: 1.2em;
+}
+
+.reason-block {
+    margin-top: 40px;
+    padding: 20px;
+    border: 1px solid rgba(76, 175, 80, 0.3);
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    #os .section-content4 {
+        padding: 20px;
+        margin: 10px;
+    }
+    
+    .os-title {
+        font-size: 1.5em;
+    }
+}
+.main-image {
+    width: 100%;
+    max-width: 300px;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+/* Стили для фона Zabbix */
+.zabbix-bg1 {
+    position: relative; 
+    padding: 0;
+    max-width: 100% !important;
+    background: url('images/zabbix1.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 55vh; /* Высота по вашему усмотрению */
+    border: none;
+}
+/* Стили для фона Zabbix */
+.zabbix-bg2 {
+    position: relative; 
+    padding: 0;
+    background-color: #111827;
+    max-width: 100% !important;
+    background-size: cover;
+    min-height: 820vh; /* Высота по вашему усмотрению */
+    border: none;
+}
+.zabbix-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6); /* Затемнение фона */
+    padding: 20px 20px;
+    color: white;
+}
+
+.zabbix-text {
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.zabbix-text h3 {
+    font-size: 3.3em;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.zabbix-text h4 {
+    text-indent: 0px;
+    font-size: 1.6em;
+    margin: 0px 0;
+}
+.zabbix-text h5 {
+    text-indent: 0px;
+    font-size: 1.3em;
+    margin: 0px 0;
+}
+.comparison_zabbix {
+    display: grid;
+    gap: 30px;
+    margin-top: 25px;
+}
+.full-width-img {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.full-width-img img {
+    width: 90%;
+    max-width: 1000px;
+    border: 1px solid #2a5c8a;
+}
+/* Стили для фона nagios */
+.nagios-bg1 {
+    position: relative; 
+    padding: 0;
+    max-width: 100% !important;
+    background: url('images/zabbix1.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 55vh; /* Высота по вашему усмотрению */
+    border: none;
+}
+/* Стили для фона nagios */
+.nagios-bg2 {
+    position: relative; 
+    padding: 0;
+    background-color: #111827;
+    max-width: 100% !important;
+    background-size: cover;
+    min-height: 150vh; /* Высота по вашему усмотрению */
+    border: none;
+}
+.nagios-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6); /* Затемнение фона */
+    padding: 20px 20px;
+    color: white;
+}
+
+.nagios-text {
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.nagios-text h3 {
+    font-size: 3.3em;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.nagios-text h4 {
+    text-indent: 0px;
+    font-size: 1.6em;
+    margin: 0px 0;
+}
+.nagios-text h5 {
+    text-indent: 0px;
+    font-size: 1.3em;
+    margin: 20px 0;
+}
+.feature-block h4 {
+    color: #4CAF50; /* Зелёный акцент */
+    border-left: 4px solid #4CAF50;
+    padding-left: 15px;
+}
+
+.comparison_nagios {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.pros li {
+    color: #8BC34A; /* Зелёный для преимуществ */
+}
+
+.vs-zabbix li {
+    color: #FFC107; /* Жёлтый для сравнений */
+}
+
+.advantages h4 {
+    font-size: 1.8em;
+    margin: 40px 0 0px;
+    text-align: center;
+}
+
+/* Стили для фона Glances */
+.glances-bg1 {
+    position: relative; 
+    padding: 0;
+    max-width: 100% !important;
+    background: url('images/zabbix1.jpg') no-repeat center center;
+    background-size: cover;
+    min-height: 55vh; /* Высота по вашему усмотрению */
+    border: none;
+}
+.glances-bg2 {
+    position: relative; 
+    padding: 0;
+    background-color: #111827;
+    max-width: 100% !important;
+    background-size: cover;
+    min-height: 150vh; /* Высота по вашему усмотрению */
+    border: none;
+}
+.glances-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6); /* Затемнение фона */
+    padding: 20px 20px;
+    color: white;
+}
+
+.glances-text {
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.glances-text h3 {
+    font-size: 3.3em;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.glances-text h4 {
+    text-indent: 0px;
+    font-size: 1.6em;
+    margin: 40px 0;
+}
+.glances-text h5 {
+    text-indent: 0px;
+    font-size: 1.3em;
+    margin: 0px 0;
+}
+.comparison_glances {
+    display: grid;
+    gap: 30px;
+    margin-top: 25px;
+}
+#monitoring1 {
+    padding: 40px 20px;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('фоновая_картинка.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#monitoring1 .section-content2 {
+    max-width: 1200px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    margin: 0px;
+}
+
+#monitoring1 h2 {
+    font-size: 2.0em;
+    color: #4CAF50;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#monitoring1 table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px 0;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+#monitoring1 th, #monitoring1 td {
+    padding: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: left;
+    vertical-align: top;
+}
+
+#monitoring1 th {
+    background-color: rgba(76, 175, 80, 0.2);
+    color: #4CAF50;
+    font-weight: 600;
+}
+
+#monitoring1 tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+#monitoring1 strong {
+    color: #4CAF50;
+}
+
+#monitoring1 p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    margin: 20px 0;
+    color: #e0e0e0;
+    padding: 15px;
+    border-left: 3px solid #4CAF50;
+    background: rgba(76, 175, 80, 0.05);
+}
+
+@media (max-width: 768px) {
+    #monitoring1 .section-content2 {
+        padding: 20px;
+        margin: 10px;
+        overflow-x: auto;
+    }
+    
+    #monitoring1 table {
+        min-width: 600px;
+    }
+    
+    #monitoring1 h2 {
+        font-size: 2em;
+    }
+}
+#firewalls1 {
+    padding: 40px 20px 80px;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('фоновая_картинка.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#firewalls1 .section-content3 {
+    max-width: 1200px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    margin: 20px;
+}
+
+#firewalls1 h2 {
+    font-size: 2.0em;
+    color: #4CAF50;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+#firewalls1 table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px 0;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+#firewalls1 th, #firewalls1 td {
+    padding: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: left;
+    vertical-align: top;
+}
+
+#firewalls1 th {
+    background-color: rgba(76, 175, 80, 0.2);
+    color: #4CAF50;
+    font-weight: 600;
+}
+
+#firewalls1 tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+#firewalls1 strong {
+    color: #4CAF50;
+}
+
+#firewalls1 p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    margin: 20px 0;
+    color: #e0e0e0;
+    padding: 15px;
+    border-left: 3px solid #4CAF50;
+    background: rgba(76, 175, 80, 0.05);
+}
+
+@media (max-width: 768px) {
+    #firewalls1 .section-content3 {
+        padding: 20px;
+        margin: 10px;
+        overflow-x: auto;
+    }
+    
+    #firewalls1 table {
+        min-width: 600px;
+    }
+    
+    #firewalls1 h2 {
+        font-size: 2em;
+    }
+}
+
+#about.section1 {
+    padding: 80px 20px;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('фоновая_картинка.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#about .section-content1 {
+    max-width: 1000px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    margin: 20px;
+}
+
+#about h4 {
+    font-size: 2em;
+    color: #4CAF50;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 10px;
+}
+
+#about p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    margin: 15px 0;
+    color: #e0e0e0;
+}
+
+#about strong {
+    color: #4CAF50;
+    font-weight: 600;
+}
+
+#about ul {
+    list-style-type: none;
+    padding-left: 20px;
+    margin-top: 20px;
+}
+
+#about ul li {
+    margin-bottom: 15px;
+    padding-left: 25px;
+    position: relative;
+    line-height: 1.6;
+    color: #e0e0e0;
+}
+
+#about ul li:before {
+    content: "•";
+    color: #4CAF50;
+    position: absolute;
+    left: 0;
+    font-size: 1.2em;
+}
+
+@media (max-width: 768px) {
+    #about.section1 { /* Исправили селектор */
+        padding: 40px 10px;
+    }
+    
+    #about .section-content1 { /* Исправили селектор */
+        padding: 20px;
+        margin: 10px;
+    }
+    
+    #about h4 {
+        font-size: 1.5em;
+    }
+    
+    #about p {
+        font-size: 1em;
+    }
+}
